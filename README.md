@@ -4,9 +4,9 @@ The following files contain the raw data, analysis outputs, and the final projec
 
 - ### **Raw FASTA Sequences**
 
-  - [cheetah_mhc_multi.fasta](cheetah_mhc_multi.fasta) - 5 distinct allele sequences for Acinonyx jubatus
+  - [cheetah_mhc_multi.fasta](cheetah_mhc_multi.fasta.txt) - 5 distinct allele sequences for Acinonyx jubatus
 
-  - [cat_mhc_multi.fasta](cat_mhc_multi.fasta) - 4 distinct allele sequences for Felis catus
+  - [cat_mhc_multi.fasta](cat_mhc_multi.fasta.txt) - 4 distinct allele sequences for Felis catus
 
 - ### **Multiple Sequence Alignment (MSA) Files**
 
